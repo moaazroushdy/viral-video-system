@@ -29,3 +29,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Existing skill integration (no duplication)
 Canonical implementation already lives in `retention-satisfaction-signals` — this entry is the pipeline slot/gate that invokes it. Do not fork its rules here.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Murch cut hierarchy: emotion first, story, rhythm, eye-trace, 2D/3D space — never cut on continuity alone. Identity casting/ranking: viewer waits for own bracket. Easy-Hard-Impossible tiering.
+
+**Gate add: every cut justified by emotion/state change; tier/bracket progress visible.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

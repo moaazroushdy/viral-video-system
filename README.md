@@ -1,6 +1,6 @@
 # Viral Video System — نظام الفيديو الفيرال
 
-110 skills + complete pre-video pipeline, built from catalogues of **100 videos, 100 books, 100 courses** on making videos viral (see `research/`, with honest coverage notes — catalogue/essence level, not full watch/read/enrolment of all 300).
+120 skills (110 viral + 10 cinema) + complete pre-video pipeline, built from catalogues of **200 videos, 200 books, 200 courses** (v1+v2, zero overlap, verified) on making videos viral (see `research/`, with honest coverage notes — catalogue/essence level, not full watch/read/enrolment of all 600).
 
 ## Start here
 1. **[PIPELINE.md](PIPELINE.md)** — 11 stages, use before every video.
@@ -22,3 +22,6 @@ Where a canonical skill already exists in the owner's custom-skills (youtube-see
 
 ## Honesty
 Evidence label (b): practitioner + platform sources. Validate on channel data: VVSA, APV, shares/saves per engaged view. Append lessons; never fake scores.
+
+## Explainer video
+`Viral_System_Explainer_AR.mp4` — Arabic explainer of this system (script/storyboard beside it).

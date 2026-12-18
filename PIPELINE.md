@@ -37,3 +37,20 @@ Funnel: Shown → VVSA → Engaged → APV/curve → Satisfaction → Shares/Sav
 
 ## Pre-video checklist (copy per video)
 Use `templates/VIDEO_BRIEF.md` — every field maps to a skill number; empty field = gate fail.
+
+## V2 Upgrades (2026-12-18 — second 100 videos / 100 books / 100 courses, zero overlap)
+- Stage 1: constraint generates story; emotion gate + ending-first frame before script (Rober/Trahan).
+- Stage 2: atomic network pocket + opinion-leader bridge (Chen/Rogers); title width declared views-vs-sales (Ed Lawrence).
+- Stage 3: hide-the-vegetables tension frame (Yes Theory); Frame1 = thumbnail, muted 1s (Youshaei/Kane).
+- Stage 4: Egri premise contradiction; Haidt moral foundation; justice/karma loop; cliffhanger withholding (Stine/Brown); promise-progress-payoff (Sanderson).
+- Stage 5/8: Murch cut hierarchy emotion-first; Easy-Hard-Impossible tiering; identity bracket waiting.
+- Stage 6: STEPPS score >=3 (Berger); designed copy/nominate act; Duhigg/Fogg returning habit.
+- Stage 7: silhouette reads muted before motion; sound = half retention, score emotion under scene.
+- Stage 10: evergreen searchable bank under viral bank (Project 24); suggested-sequel bigger-better (Brian Dean); weekly accountability review.
+Research: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence, evidence b).
+
+## Higgsfield Workshop Integration (owner-supplied 2026-12-18)
+Story first; Elements refs + character sheet + location plate (~70% believability) locked before generation; shot list + motion map/previs approved before spend; 2s establishing generated to prove space then deleted if it drags hook; edit while generating; information order hook->context->escalation->payoff. Detail: research/higgsfield-workshop.md. Gate: no generation without story+shot list+refs+previs.
+
+## Cinema Film Stage (skills 111-120)
+Directing shot list -> clip splitting (one action/clip, last-frame chain) -> ready prompt templates -> character/location continuity refs -> camera/light -> sound ledger -> edit while generating -> film QC gate.

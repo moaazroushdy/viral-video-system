@@ -29,3 +29,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Existing skill integration (no duplication)
 Canonical implementation already lives in `audience-persona-per-video` — this entry is the pipeline slot/gate that invokes it. Do not fork its rules here.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Evergreen searchable bank under viral bank (Project 24); suggested-sequel: make bigger-better sequel to winner (Brian Dean); accountability weekly review (Creator Now).
+
+**Gate add: sequel candidate + evergreen companion declared; weekly review logged.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

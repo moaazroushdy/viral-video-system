@@ -29,3 +29,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Existing skill integration (no duplication)
 Canonical implementation already lives in `retention-by-action (Gate G7)` — this entry is the pipeline slot/gate that invokes it. Do not fork its rules here.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Constraint generates story (Trahan $0.01, Casey Bike Lanes); emotion gate + ending-first (Rober): kill idea lacking named emotion AND final payoff frame. Justice/karma loop = cheapest escalation.
+
+**Gate add: constraint stated in one line; emotion named; ending frame described before script.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

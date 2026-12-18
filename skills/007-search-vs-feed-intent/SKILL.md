@@ -26,3 +26,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Evidence label
 (b) Practitioner + platform-source synthesis from research/ (100 videos, 100 books, 100 courses catalogues). Not a controlled experiment; validate on channel data (VVSA, APV, shares/saves per engaged view) and append lessons.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Atomic network before broad wave (Chen Cold Start; Rogers diffusion): seed = one dense pocket that shares internally, then opinion-leader bridge. Broad-specific title wins views, narrow-specific wins sales (Ed Lawrence) — choose by goal, declare in brief.
+
+**Gate add: name atomic pocket + bridge person/format; title width declared views-vs-sales.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

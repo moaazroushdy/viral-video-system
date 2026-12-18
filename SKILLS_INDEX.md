@@ -143,3 +143,7 @@
 108. **[Cross-Platform Adaptation](skills/108-cross-platform-adaptation/SKILL.md)** — Same video, native packaging per platform.
 109. **[Reused Content Guard](skills/109-reused-content-guard/SKILL.md)** — Re-upload without genuine addition loses reach.
 110. **[Weekly PDCA Review](skills/110-weekly-pdca-review/SKILL.md)** — Systems beat motivation; review weekly with numbers.
+
+## 12-cinema-film (111-120, added 2026-12-18)
+111. Cinema Directing · 112. Clip Splitting · 113. Ready Prompt Templates · 114. Character Continuity · 115. Location Continuity · 116. Camera Language · 117. Lighting & Color Cinema · 118. Sound Design Cinema · 119. Edit While Generating · 120. Film QC Gate
+Templates: templates/cinema-prompts.md · Workshop: research/higgsfield-workshop.md

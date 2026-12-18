@@ -26,3 +26,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Evidence label
 (b) Practitioner + platform-source synthesis from research/ (100 videos, 100 books, 100 courses catalogues). Not a controlled experiment; validate on channel data (VVSA, APV, shares/saves per engaged view) and append lessons.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Cliffhanger withholding (Stine/Dan Brown): withhold key info, reveal partial. Hook from viewer's literal comment words (Copy School). Promise-progress-payoff (Sanderson).
+
+**Gate add: withheld info named; hook words sourced from audience language.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

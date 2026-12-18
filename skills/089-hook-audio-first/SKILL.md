@@ -26,3 +26,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Evidence label
 (b) Practitioner + platform-source synthesis from research/ (100 videos, 100 books, 100 courses catalogues). Not a controlled experiment; validate on channel data (VVSA, APV, shares/saves per engaged view) and append lessons.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Sound is half retention (Berklee): score emotion under scene (Zimmer v1 reinforced), dialogue economy (McKee Dialogue): subtext over statement.
+
+**Gate add: emotion-under-scene named per beat; no line states what image shows.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).

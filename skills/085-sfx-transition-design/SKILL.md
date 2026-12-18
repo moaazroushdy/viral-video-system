@@ -29,3 +29,10 @@ Skipping this skill silently: the video may still render, but the seed/retention
 
 ## Existing skill integration (no duplication)
 Canonical implementation already lives in `transition-sounds-sound-design` — this entry is the pipeline slot/gate that invokes it. Do not fork its rules here.
+
+## V2 Upgrade (2026-12-18, second 100/100/100)
+Sound is half retention (Berklee): score emotion under scene (Zimmer v1 reinforced), dialogue economy (McKee Dialogue): subtext over statement.
+
+**Gate add: emotion-under-scene named per beat; no line states what image shows.**
+
+Sources: research/videos-100-v2.md, books-100-v2.md, courses-100-v2.md (catalogue/essence level, evidence b).
