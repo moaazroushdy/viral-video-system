@@ -152,3 +152,7 @@ Templates: templates/cinema-prompts.md · Workshop: research/higgsfield-workshop
 121 Masters · 122 Angles · 123 Movement · 124 Hollywood Lighting · 125 Composition · 126 Lens Intimacy · 127 Color Psychology · 128 Production Impact Ranking
 ## Emotions system
 emotions/ 14 emotion skills + templates/emotion-prompt.md + Pipeline Stage 4.5
+
+
+## Presentation Opening Gate (owner 2026-12-18)
+Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
