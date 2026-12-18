@@ -1,0 +1,28 @@
+---
+name: idea-scoring-matrix
+description: Idea Scoring Matrix — viral video system skill 14/110, domain 02-idea-trend. Use in pre-video pipeline stage 02-idea-trend.
+---
+
+# 014 — Idea Scoring Matrix
+
+**Domain:** 02-idea-trend · **Pipeline stage:** see PIPELINE.md
+
+## Essence (الزتونة)
+Score ideas before production cost is sunk.
+
+## Rule
+Score demand, emotion, visual, novelty, producibility 0-2 each.
+
+## Gate / Metric
+Gate: >=7/10 to produce
+
+## How to apply
+1. Declare this skill's output in the video brief before scripting/rendering.
+2. Produce the artefact named in the gate (sheet, test, timestamp, or metric).
+3. If the gate fails, fix this variable only — do not compensate elsewhere.
+
+## Failure mode
+Skipping this skill silently: the video may still render, but the seed/retention/share mechanism it protects is unmeasured and usually broken.
+
+## Evidence label
+(b) Practitioner + platform-source synthesis from research/ (100 videos, 100 books, 100 courses catalogues). Not a controlled experiment; validate on channel data (VVSA, APV, shares/saves per engaged view) and append lessons.

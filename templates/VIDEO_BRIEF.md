@@ -1,0 +1,16 @@
+# Video Brief — fill before scripting (skill # in brackets)
+- Seed viewer [001]: / last 5 completed: / language [008]: / length neighbourhood [006]:
+- Persona pain phrase [005]: / objections: / named share recipient [061]:
+- Trend brief 2 sources [011]: / outlier/proven reference [012,013]: / genuine difference:
+- Idea score /10 [014]: demand_ emotion_ visual_ novelty_ producible_
+- Curiosity question [015]: / stakes [016]: / contrast pair [017]: / process-first opening [018]:
+- Packaging [021-030]: title variants: / thumbnail words: / Frame0 description: / stranger test:
+- Hook 1.5s visual+verbal [031,032]: / open loop [033]: / payoff timestamps [039]:
+- Story [041-050]: want/need: / antagonist: / escalation 3: / twist clue: / verdict line: / loop:
+- Retention [051-060]: unfinished task: / progress counter: / re-hook at: / reveals:
+- Triggers [061-070]: share: / save: / comment binary: / identity:
+- Visual [071-080]: fingerprint: / beauty score: / color script: / safe zones checked:
+- Audio [081-090]: voice+emotion sheet: / Arabic transcribe-back: / SFX ledger: / LUFS:
+- Edit QC [091-100]: muted watch: / frame strip: / measure_video:
+- Score /100 + interval [101]: / slot [101 publish]: / prediction recorded:
+- Post: VVSA: APV: shares/engaged: saves: decision SEQUEL/REWORK/KILL:

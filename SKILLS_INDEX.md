@@ -1,0 +1,145 @@
+# Viral Video System — 110 Skills Index
+
+
+## 01-seed-audience
+
+1. **[Seed Viewer Definition](skills/001-seed-viewer-definition/SKILL.md)** — YouTube tests on a seed audience first; a vague audience gets a vague test. _(canonical: youtube-seed-audience)_
+2. **[Audience Is The Algorithm](skills/002-audience-is-algorithm/SKILL.md)** — The algorithm is viewer behaviour aggregated; satisfy a real viewer, not a machine.
+3. **[Wave Expansion Design](skills/003-wave-expansion-design/SKILL.md)** — Expansion goes to colder viewers; the promise must survive strangers. _(canonical: wave-expansion-packaging)_
+4. **[Seed Poisoning Prevention](skills/004-seed-poisoning-prevention/SKILL.md)** — Mixed topics/languages/lengths teach YouTube the wrong seed. _(canonical: seed-poisoning-audit)_
+5. **[Persona Pain Language](skills/005-persona-pain-language/SKILL.md)** — People stop for their own words, not expert words.
+6. **[Completion Neighbourhood](skills/006-completion-neighbourhood/SKILL.md)** — Seed viewers complete videos like yours in length/format; match that neighbourhood.
+7. **[Search vs Feed Intent](skills/007-search-vs-feed-intent/SKILL.md)** — Search viewers want an answer; feed viewers want a feeling. Packaging differs.
+8. **[Language & Dialect Lock](skills/008-language-dialect-lock/SKILL.md)** — Language mixing splits the seed and halves expansion.
+9. **[Returning Viewer Bridge](skills/009-returning-viewer-bridge/SKILL.md)** — Returning viewers seed faster when format is recognisable.
+10. **[Cold Audience Test](skills/010-cold-audience-test/SKILL.md)** — Warm fans forgive; cold viewers decide virality.
+
+## 02-idea-trend
+
+11. **[Trend Brief Before Script](skills/011-trend-brief-before-script/SKILL.md)** — No script before demand evidence from two sources. _(canonical: trend-idea-mining)_
+12. **[Proven Story Imitation](skills/012-proven-story-imitation/SKILL.md)** — Imitate proven demand with genuine formulation difference, never copy.
+13. **[Outlier Mining](skills/013-outlier-mining/SKILL.md)** — Videos beating their channel median reveal transferable engines.
+14. **[Idea Scoring Matrix](skills/014-idea-scoring-matrix/SKILL.md)** — Score ideas before production cost is sunk.
+15. **[Curiosity Gap Engine](skills/015-curiosity-gap-engine/SKILL.md)** — A gap between known and wanted-to-know pulls completion.
+16. **[Stakes Escalation Idea](skills/016-stakes-escalation-idea/SKILL.md)** — Low stakes = low completion; raise cost of failure.
+17. **[Contrast Pair Idea](skills/017-contrast-pair-idea/SKILL.md)** — Opposite outcomes in one frame explain themselves silently.
+18. **[Process-First Idea](skills/018-process-first-idea/SKILL.md)** — Showing making/effort earns appreciation; result is end reward. _(canonical: retention-by-action (Gate G7))_
+19. **[Timeliness Window](skills/019-timeliness-window/SKILL.md)** — Trend value decays; speed beats perfection inside window.
+20. **[Series Engine](skills/020-series-engine/SKILL.md)** — Series train seed and returning viewers; singles gamble.
+
+## 03-packaging
+
+21. **[Packaging Before Render](skills/021-packaging-before-render/SKILL.md)** — Title/thumbnail/Frame0 decide the click/stay before craft matters. _(canonical: viral-thumbnails)_
+22. **[One Promise Three Surfaces](skills/022-one-promise-three-surfaces/SKILL.md)** — Title, thumbnail, hook = one promise, zero duplication.
+23. **[Thumbnail Stamp Test](skills/023-thumbnail-stamp-test/SKILL.md)** — If unreadable at 120px it does not exist in feed. _(canonical: viral-thumbnails)_
+24. **[Title Curiosity Formula](skills/024-title-curiosity-formula/SKILL.md)** — Specific + tension + unfinished beats clever.
+25. **[Frame0 Thumbnail Unity](skills/025-frame0-thumbnail-unity/SKILL.md)** — Frame0 is the Shorts thumbnail; compose it as cover. _(canonical: viral-thumbnails)_
+26. **[Clickbait Satisfaction Line](skills/026-clickbait-satisfaction-line/SKILL.md)** — Promise broken = satisfaction death even with clicks.
+27. **[Visual Hierarchy Packaging](skills/027-visual-hierarchy-packaging/SKILL.md)** — Eye lands one place first; make it the tension.
+28. **[Color Contrast Packaging](skills/028-color-contrast-packaging/SKILL.md)** — Contrast stops scroll; pretty harmony does not.
+29. **[Packaging A/B Variants](skills/029-packaging-ab-variants/SKILL.md)** — One variant is an opinion; variants are data.
+30. **[Description SEO Seed](skills/030-description-seo-seed/SKILL.md)** — Description/hashtags classify seed for search/browse.
+
+## 04-hook
+
+31. **[First 1.5s Hook](skills/031-first-15s-hook/SKILL.md)** — Stay/swipe decided in first 1.5 seconds.
+32. **[Visual+Verbal Hook](skills/032-hook-visual-verbal/SKILL.md)** — Silent-understandable visual plus spoken tension doubles stop.
+33. **[Open Loop Hook](skills/033-open-loop-hook/SKILL.md)** — Unfinished action/question compels completion.
+34. **[Pattern Interrupt Hook](skills/034-pattern-interrupt-hook/SKILL.md)** — Brain ignores predicted frames; violate prediction safely.
+35. **[Negative / Warning Hook](skills/035-negative-hook/SKILL.md)** — Loss aversion stops faster than gain.
+36. **[Number Hook](skills/036-number-hook/SKILL.md)** — Specific numbers signal concrete payoff.
+37. **[Identity Hook](skills/037-identity-hook/SKILL.md)** — 'People like me' stops; generic advice swipes.
+38. **[In Medias Res](skills/038-in-medias-res/SKILL.md)** — Start at crisis, explain backwards.
+39. **[Hook Payoff Contract](skills/039-hook-payoff-contract/SKILL.md)** — Every hook is a contract; pay early partial, full at end.
+40. **[Re-Hook](skills/040-hook-rehook/SKILL.md)** — Mid-video dip needs second hook before drop.
+
+## 05-story
+
+41. **[But/Therefore Arc](skills/041-but-therefore-arc/SKILL.md)** — And-then is boring; but/therefore creates causality.
+42. **[Three-Act Short](skills/042-three-act-short/SKILL.md)** — Setup-conflict-payoff compressed to seconds.
+43. **[Want vs Need](skills/043-character-want-need/SKILL.md)** — Want drives plot, need drives meaning.
+44. **[Antagonist Force](skills/044-antagonist-force/SKILL.md)** — No resistance, no story.
+45. **[Escalation Ladder](skills/045-escalation-ladder/SKILL.md)** — Each attempt fails bigger until insight.
+46. **[Earned Twist](skills/046-twist-earned/SKILL.md)** — Twist must surprise and feel inevitable.
+47. **[Emotional Arc Design](skills/047-emotional-arc-design/SKILL.md)** — Feeling curve is retention curve.
+48. **[Wisdom Verdict Ending](skills/048-wisdom-verdict-ending/SKILL.md)** — Ending verdict gives share/save reason.
+49. **[Loop Ending](skills/049-loop-ending/SKILL.md)** — Ending that restarts beginning multiplies watch time.
+50. **[Dialogue Economy](skills/050-dialogue-economy/SKILL.md)** — Every line must move plot, character, or emotion.
+
+## 06-retention
+
+51. **[Visual Reset ~2s](skills/051-visual-reset-2s/SKILL.md)** — State change every ~2s prevents habituation.
+52. **[Retention By Action](skills/052-retention-by-action/SKILL.md)** — Unfinished physical task beside speech holds attention. _(canonical: retention-by-action)_
+53. **[Progress Counter](skills/053-progress-counter/SKILL.md)** — Visible progress makes waiting tolerable.
+54. **[Information Drip](skills/054-information-drip/SKILL.md)** — Reveal in pieces, each piece opens next question.
+55. **[Rhythm Variation](skills/055-rhythm-variation/SKILL.md)** — Metronome cuts numb; varied rhythm breathes.
+56. **[Dead Air Killer](skills/056-dead-air-killer/SKILL.md)** — Silence/stillness without tension = swipe.
+57. **[Retention Curve Reading](skills/057-retention-curve-reading/SKILL.md)** — Curve shape diagnoses exact broken beat.
+58. **[Completion Engineering](skills/058-completion-engineering/SKILL.md)** — Shorter with full payoff beats longer diluted.
+59. **[Satisfaction Signals](skills/059-satisfaction-signals/SKILL.md)** — Satisfaction per engaged view drives expansion beyond watch. _(canonical: retention-satisfaction-signals)_
+60. **[Sequel/Rework/Kill](skills/060-sequel-rework-kill/SKILL.md)** — Data decides next video, not hope.
+
+## 07-psychology
+
+61. **[Named Share Trigger](skills/061-share-trigger-named/SKILL.md)** — People share to a specific person, not to everyone.
+62. **[Save Trigger Utility](skills/062-save-trigger-utility/SKILL.md)** — Saves come from future-use value.
+63. **[Comment Tension](skills/063-comment-tension/SKILL.md)** — Comments need a side to pick.
+64. **[Identity Signal](skills/064-identity-signal/SKILL.md)** — Sharing signals who I am; give identity badge.
+65. **[Honest Social Proof](skills/065-social-proof-honest/SKILL.md)** — Real proof persuades; fake proof destroys trust.
+66. **[Loss Aversion Frame](skills/066-loss-aversion-frame/SKILL.md)** — Losses loom larger than gains.
+67. **[Curiosity vs Confusion](skills/067-curiosity-vs-confusion/SKILL.md)** — Curiosity pulls, confusion swipes; gap must be specific.
+68. **[Peak-End Rule](skills/068-emotional-peak-end/SKILL.md)** — Memory = peak + ending; engineer both.
+69. **[Relatability Mirror](skills/069-relatability-mirror/SKILL.md)** — Seen-feeling drives shares more than impressed-feeling.
+70. **[Moral Clarity](skills/070-moral-clarity/SKILL.md)** — Clear virtue/vice is shareable; mush is not.
+
+## 08-visual
+
+71. **[Visual Fingerprint](skills/071-fingerprint-visual-identity/SKILL.md)** — Recognisable in 0.5s = returning seed.
+72. **[Character Appeal & Beauty](skills/072-character-appeal-beauty/SKILL.md)** — Crude characters kill trust and stop-rate. _(canonical: fine-arts-character-drawing)_
+73. **[Composition & Depth](skills/073-composition-depth/SKILL.md)** — Flat staging reads cheap; depth holds eye.
+74. **[Color Script](skills/074-color-script/SKILL.md)** — Color per beat carries emotion before words.
+75. **[Lighting & Mood](skills/075-lighting-mood/SKILL.md)** — Light directs eye and feeling.
+76. **[Typography & Safe Zones](skills/076-typography-safe-zones/SKILL.md)** — Broken/misplaced text vetoes regardless of score. _(canonical: platform-text-safe-zones + arabic-video-typography)_
+77. **[Icon & Shape Language](skills/077-icon-shape-language/SKILL.md)** — Shapes explain faster than squares/text.
+78. **[Camera Motion Purpose](skills/078-camera-motion-purpose/SKILL.md)** — Camera moves to reveal/follow, never randomly.
+79. **[Thumbnail Frame Craft](skills/079-thumbnail-frame-craft/SKILL.md)** — One composed frame serves cover + Frame0.
+80. **[Visual Metaphor](skills/080-visual-metaphor/SKILL.md)** — Abstract idea needs physical metaphor.
+
+## 09-audio
+
+81. **[Voice Emotion Direction](skills/081-voice-emotion-direction/SKILL.md)** — Voice must feel story, not read text. _(canonical: emotional-voice-storytelling)_
+82. **[Arabic Pronunciation Gate](skills/082-arabic-pronunciation-gate/SKILL.md)** — Garbled Arabic vetoes any score. _(canonical: arabic-ai-voice-pronunciation)_
+83. **[Golden Announcer Voice](skills/083-golden-announcer-voice/SKILL.md)** — Controlled authority, not forced bass. _(canonical: egyptian-golden-announcer-voice)_
+84. **[Music Emotion Bed](skills/084-music-emotion-bed/SKILL.md)** — Music amplifies arc or fights voice.
+85. **[SFX & Transition Design](skills/085-sfx-transition-design/SKILL.md)** — Sound marks state change for brain. _(canonical: transition-sounds-sound-design)_
+86. **[Silence As Tool](skills/086-silence-as-tool/SKILL.md)** — Pause before verdict creates weight.
+87. **[Mix & Loudness](skills/087-audio-mix-loudness/SKILL.md)** — Bad mix = swipe before story.
+88. **[Caption Rhythm](skills/088-caption-rhythm/SKILL.md)** — Captions pace reading and retention.
+89. **[Audio Hook First](skills/089-hook-audio-first/SKILL.md)** — First sound is hook too.
+90. **[Voice-Character Match](skills/090-voice-character-match/SKILL.md)** — Gender/age mismatch breaks belief.
+
+## 10-editing
+
+91. **[Edit On Beat](skills/091-edit-on-beat/SKILL.md)** — Cuts on dialogue/music beats feel invisible. _(canonical: beat-sync-editing + closa-sync)_
+92. **[Jump Cut Economy](skills/092-jump-cut-economy/SKILL.md)** — Remove every frame not earning attention.
+93. **[B-Roll Proof](skills/093-broll-proof/SKILL.md)** — Show proof, don't claim it.
+94. **[Speed Ramp Purpose](skills/094-speed-ramp-purpose/SKILL.md)** — Speed change marks effort/time passage.
+95. **[Pattern Interrupt Edit](skills/095-pattern-interrupt-edit/SKILL.md)** — Interrupt every 2-4s with meaning change.
+96. **[Cold Open Edit](skills/096-cold-open-edit/SKILL.md)** — No intro, no logo, crisis first.
+97. **[Subtitle Burn Decision](skills/097-subtitle-burn-decision/SKILL.md)** — Burned captions help muted feed, hurt if messy.
+98. **[Aspect Versioning](skills/098-aspect-versioning/SKILL.md)** — Each platform crop is its own packaging.
+99. **[QC Frame Strip](skills/099-qc-frame-strip/SKILL.md)** — Never sign done from one screenshot.
+100. **[Render Determinism](skills/100-render-determinism/SKILL.md)** — Reproducible render = fixable video.
+
+## 11-publish-measure
+
+101. **[Publish Timing Slots](skills/101-publish-timing-slots/SKILL.md)** — Slot matters less than seed fit, but measure slots.
+102. **[Viral Probability Interval](skills/102-viral-probability-interval/SKILL.md)** — Pre-publish virality is interval, never certainty. _(canonical: viral-probability-gate)_
+103. **[Persona Before Script](skills/103-persona-before-script/SKILL.md)** — Persona sheet before any script line. _(canonical: audience-persona-per-video)_
+104. **[Analytics Funnel Diagnosis](skills/104-analytics-funnel-diagnosis/SKILL.md)** — Earliest broken stage is the fix. _(canonical: shorts-stuck-diagnosis)_
+105. **[Symptom-Cause-Fix](skills/105-symptom-cause-fix/SKILL.md)** — No views/comments/likes each has distinct cause. _(canonical: symptom-cause-fix-diagnostics)_
+106. **[Prediction Calibration](skills/106-prediction-calibration/SKILL.md)** — Record prediction, compare outcome, calibrate.
+107. **[Comment Pin & CTA](skills/107-comment-pinning-cta/SKILL.md)** — Pinned comment extends story and debate.
+108. **[Cross-Platform Adaptation](skills/108-cross-platform-adaptation/SKILL.md)** — Same video, native packaging per platform.
+109. **[Reused Content Guard](skills/109-reused-content-guard/SKILL.md)** — Re-upload without genuine addition loses reach.
+110. **[Weekly PDCA Review](skills/110-weekly-pdca-review/SKILL.md)** — Systems beat motivation; review weekly with numbers.
