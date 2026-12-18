@@ -147,3 +147,8 @@
 ## 12-cinema-film (111-120, added 2026-12-18)
 111. Cinema Directing · 112. Clip Splitting · 113. Ready Prompt Templates · 114. Character Continuity · 115. Location Continuity · 116. Camera Language · 117. Lighting & Color Cinema · 118. Sound Design Cinema · 119. Edit While Generating · 120. Film QC Gate
 Templates: templates/cinema-prompts.md · Workshop: research/higgsfield-workshop.md
+
+## 13-cinematography (121-128)
+121 Masters · 122 Angles · 123 Movement · 124 Hollywood Lighting · 125 Composition · 126 Lens Intimacy · 127 Color Psychology · 128 Production Impact Ranking
+## Emotions system
+emotions/ 14 emotion skills + templates/emotion-prompt.md + Pipeline Stage 4.5

@@ -54,3 +54,8 @@ Story first; Elements refs + character sheet + location plate (~70% believabilit
 
 ## Cinema Film Stage (skills 111-120)
 Directing shot list -> clip splitting (one action/clip, last-frame chain) -> ready prompt templates -> character/location continuity refs -> camera/light -> sound ledger -> edit while generating -> film QC gate.
+
+## Stage 4.5 — Emotion System (mandatory per beat)
+Declare emotion+intensity per beat; load emotions/<emotion>.md (lighting, music/sound, facial, body, voice, camera, color); prompt auto-expanded via templates/emotion-prompt.md; muted-still + voice-only tests; peak-end engineered. Emotions: joy fear anger sadness surprise disgust love hope shame pride awe tension calm determination.
+## Cinematography (skills 121-128)
+Masters/books essence research/cinematography-masters.md; angles/movement/lighting/composition grammar; production impact ranking story>location>light>lens>composition>movement>color>sound>edit>gear.

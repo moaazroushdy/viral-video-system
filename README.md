@@ -1,6 +1,6 @@
 # Viral Video System — نظام الفيديو الفيرال
 
-120 skills (110 viral + 10 cinema) + complete pre-video pipeline, built from catalogues of **200 videos, 200 books, 200 courses** (v1+v2, zero overlap, verified) on making videos viral (see `research/`, with honest coverage notes — catalogue/essence level, not full watch/read/enrolment of all 600).
+128 skills (110 viral + 10 cinema + 8 cinematography) + 14 emotion skills + complete pre-video pipeline, built from catalogues of **200 videos, 200 books, 200 courses** (v1+v2, zero overlap, verified) on making videos viral (see `research/`, with honest coverage notes — catalogue/essence level, not full watch/read/enrolment of all 600).
 
 ## Start here
 1. **[PIPELINE.md](PIPELINE.md)** — 11 stages, use before every video.
