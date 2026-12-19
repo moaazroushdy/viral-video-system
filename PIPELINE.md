@@ -135,3 +135,49 @@ Extracted by studying the Abdo Builds Things channel; canonical source: https://
 - `skills/abdo-builds-things/model-benchmark-known-answer/SKILL.md` — model/tool selection before generation spend: known-answer tests + credit measurement.
 
 Hard gates stay: approved start/proof frame before render, agent QC before delivery, break-even math before production spend, no invented numbers.
+
+<!-- virality-analyzer-measure:v1 -->
+## Design AND Measure — Virality Analyzer gates (owner order 2026-12-19)
+
+This repo no longer only designs; it measures. The analyzer lives inside
+this repo at `tools/virality-analyzer/` (full runnable core + tests +
+examples; standalone home with vendor sources:
+https://github.com/moaazroushdy/virality-analyzer-pipeline).
+Stdlib + ffmpeg only, no API keys. Exit code = gate (0 pass / 2 fix / 3 reject).
+
+### BEFORE gate — advice before spend (Stage 3 packaging lock + Stage 4 hook)
+After title/thumbnail concept + script exist, BEFORE render/generation spend:
+```bash
+cd tools/virality-analyzer
+python3 -m virality analyze --script script.txt --title "<title>" \
+  --thumb-text "<=4 words>" --platform shorts --out <video-package>/before/
+```
+Read ranked fixes; change ONE lever at a time (bounded hill-climbing:
+micro = 3 candidates/1+1 rounds, standard = beam 3, max 2 rounds/stage);
+re-score after each lever; keep only gains above noise (~3 pts) with no
+hard-gate regression. Target >=75; 60-74 = fix loop; <60 = redesign the
+premise/packaging, do not render. Script mode never penalizes missing
+frames (they do not exist yet) — visual dims are declared-plan proxies and
+are measured for real at the AFTER gate. Advice is mandatory input to
+Stage 3/4 decisions, not decoration: record BEFORE score + levers changed
+in templates/VIDEO_BRIEF.md.
+
+### AFTER gate — final test before publish (Stage 8 QC + Stage 9 score)
+On the final mp4, with real title/thumbnail/transcript:
+```bash
+python3 -m virality analyze final.mp4 --title "<title>" \
+  --thumbnail thumb.png --thumb-text "<hook>" --transcript captions.srt \
+  --platform shorts --out <video-package>/after/
+```
+>=75 publish-eligible; 60-74 fix the ONE named lever and re-score once
+(bounded: max 3 final-whole rounds); <60 reject/rework; garbled Arabic =
+veto at any score (`--arabic-garbled`). Save report.md/json + contact
+sheet beside the video package. No publish without an AFTER report or an
+explicit owner override recorded in the calibration log.
+
+### Stage 10 — calibration (predicted vs real)
+After publishing, log BEFORE/AFTER score vs real 48h/7d analytics in
+`templates/CALIBRATION_LOG.md` (copy per channel). Weights change only on
+measured evidence above the 500-view sample floor, one lever at a time.
+Proof example: `tools/virality-analyzer/examples/before-after-youssef/`
+(BEFORE 64.1 advice -> AFTER 74.4 verdict on the published film).

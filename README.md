@@ -1,5 +1,8 @@
 # Viral Video System — نظام الفيديو الفيرال
 
+<p align="center"><img src="tools/virality-analyzer/assets/hero.png" alt="Virality Analyzer — design and measure" width="820"></p>
+<p align="center"><img src="tools/virality-analyzer/assets/pipeline.svg" alt="Animated pipeline: before gate, production, after gate" width="820"></p>
+
 128 skills (110 viral + 10 cinema + 8 cinematography) + 14 emotion skills + complete pre-video pipeline, built from catalogues of **200 videos, 200 books, 200 courses** (v1+v2, zero overlap, verified) on making videos viral (see `research/`, with honest coverage notes — catalogue/essence level, not full watch/read/enrolment of all 600).
 
 ## Start here
@@ -71,3 +74,26 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-measure:v1 -->
+## 🎯 Design AND Measure — يصمّم ويقيس (owner order 2026-12-19)
+
+This repo designs the video (128 skills, 11 stages) **and measures it**
+with the embedded [Virality Analyzer](tools/virality-analyzer/SKILL.md):
+
+| Gate | When | Command | Decision |
+|---|---|---|---|
+| **BEFORE** (advice) | Stage 3–4, script+title ready, before render spend | `python3 -m virality analyze --script script.txt --title "..." --thumb-text "..."` | ranked fixes, one lever at a time, re-score to ≥75 |
+| **AFTER** (final test) | Stage 8–9, final mp4 | `python3 -m virality analyze final.mp4 --title "..." --thumbnail thumb.png --transcript captions.srt` | ≥75 publish · 60–74 fix one lever · <60 reject · Arabic garble veto |
+| **CALIBRATION** | Stage 10, 48h/7d after publish | log in `templates/CALIBRATION_LOG.md` | predicted vs real; weights change only above 500-view floor |
+
+Proof on a real published film: BEFORE **64.1** (advice) → AFTER **74.4**
+(verdict) — `tools/virality-analyzer/examples/before-after-youssef/`.
+Standalone analyzer repo (with vendor sources):
+https://github.com/moaazroushdy/virality-analyzer-pipeline
+
+### بالعربي
+الريبو ده مش بيصمم بس، بيقيس كمان: قبل عمايل الفيديو المحلّل يدي نصايح
+مرتبة على السكربت والعنوان (رافعة واحدة كل مرة)، وبعد الرندر يختبر
+الملف النهائي ويدي حكم نشر/إصلاح/رفض، وبعد النشر بنقارن التوقع
+بالأرقام الحقيقية في سجل المعايرة.

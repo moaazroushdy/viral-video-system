@@ -66,3 +66,12 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-measure:v1 -->
+## Measure gate (owner 2026-12-19)
+Packaging is not locked until the BEFORE gate scores it: run
+`tools/virality-analyzer` in `--script` mode with the chosen title +
+thumb-text; packaging dimension + ranked fixes feed the title/thumbnail
+tournament (one lever at a time, bounded). AFTER gate re-measures the real
+thumbnail contrast/duplication on the final file. See PIPELINE.md
+"Design AND Measure".

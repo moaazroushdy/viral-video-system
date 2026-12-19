@@ -63,3 +63,13 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-measure:v1 -->
+## Measuring instrument (owner 2026-12-19)
+The score/interval in this skill is produced by the embedded analyzer
+(`tools/virality-analyzer/`, `python3 -m virality analyze`): BEFORE gate
+(script mode, advice loop) and AFTER gate (final mp4, publish/fix/reject
+exit code), gates >=75 / 60-74 one lever / <60 reject / Arabic veto /
+probability interval capped 35%. Predicted vs real goes to
+`templates/CALIBRATION_LOG.md`; weights change only above the 500-view
+sample floor. See PIPELINE.md "Design AND Measure".

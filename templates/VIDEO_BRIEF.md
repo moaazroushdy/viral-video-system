@@ -51,3 +51,10 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-measure:v1 -->
+## Analyzer gates (mandatory, owner 2026-12-19)
+- BEFORE score (script mode): ___ /100 · levers changed: ___ · rounds: ___
+- AFTER score (final mp4): ___ /100 · verdict: PASS / FIX / REJECT / owner override
+- Report paths: before/report.md · after/report.md (saved beside package)
+- Calibration row added after publish (48h/7d): yes / no

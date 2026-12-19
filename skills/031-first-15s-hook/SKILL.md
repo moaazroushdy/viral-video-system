@@ -63,3 +63,11 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-measure:v1 -->
+## Measure gate (owner 2026-12-19)
+Hook text is scored at the BEFORE gate (`--script` mode, hook_0_3s from
+script text) and the rendered hook is measured at the AFTER gate (visual
+change 0-3s, hook score /100; hook <50 with sustain >=70 = RECUT HOOK
+verdict). Fix loop: one lever, re-score, bounded rounds. See PIPELINE.md
+"Design AND Measure".
