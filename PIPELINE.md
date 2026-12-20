@@ -245,3 +245,20 @@ score reported (report-only until calibration, owner decision
 2026-12-20; stop only garbled Arabic/tofu or real error), channel/
 duplicate/AI-disclosure integrity, and a publish report naming the
 skills used. Unchecked item = do not upload, report the blocker.
+
+<!-- trending-caption-motion:v1 -->
+## Trending Caption Motion (owner order 2026-12-20)
+
+Mandatory at Stage 7 (typography) / Stage 8 (caption rhythm/QC): load
+`skills/trending-caption-motion/SKILL.md` under the captions-artistry
+emotion call. Declare one of 5 numeric styles (Beast pop / Hormozi pill /
+Karaoke highlight / Clean motion-graphics pill house default / Mask line
+reveal), size 7.5-12%W, pop 80-160ms ease-out-back, one accent per beat,
+word-by-word reveal synced to ASR word times, caption anchor y1080-1240
+x80-880 at 1080x1920, animated counter pill+bar when a counter exists,
+Arabic RTL words-only (never letters), anti-tofu glyph gate
+(`scripts/check_glyphs.py` PASS before render), garbled Arabic veto.
+QC: muted, 360p, grayscale, safe-zone overlay, word-sync spot-check.
+Renderer: `skills/trending-caption-motion/scripts/caption_motion_render.py`
+(accepts input path; re-runs unchanged on the AI-upscaled master).
+Vendor retention percentages are claims, never measured fact.
