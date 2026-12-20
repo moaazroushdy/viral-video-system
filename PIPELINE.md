@@ -201,3 +201,18 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- keyword-outlier-recommendations:v1 -->
+## Keyword & Outlier Recommendations (owner order 2026-12-20, vidIQ-style)
+Mandatory at Stage 0/1/2/3: load `skills/keyword-outlier-recommendations/SKILL.md`.
+Stage 0: channel topic averages + competitor set (2x-50x, same niche/language)
+define production lines. Stage 1-2: no script without a keyword scoring >=55
+on the declared formula (0.35 demand + 0.20 growth + 0.30 niche fit +
+0.15 low competition) or a niche outlier >=5x (views/channel average, with
+VPH), sourced free first (Analytics search terms, outlier titles/tags,
+YouTube autocomplete/search, Google Trends YouTube filter, comment wording;
+paid-tool scores are vendor estimates, never subscribe before exhausting free).
+Stage 3: title tournament with declared heuristic score + tags ranked by
+keyword score, zero duplication with thumbnail. Stage 10: predicted keyword/
+title score vs realised multiple; recalibrate weights only on >=10 videos.
+Scorer: `skills/keyword-outlier-recommendations/scripts/keyword_score.py`.

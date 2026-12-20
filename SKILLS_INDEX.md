@@ -213,3 +213,6 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+## Keyword & Outlier Recommendations (2026-12-20)
+- **[Keyword & Outlier Recommendations](skills/keyword-outlier-recommendations/SKILL.md)** — vidIQ-style keyword/outlier/title/tag recommendations with declared formulas and free sources; mandatory Stage 0/1/2/3 before script.
