@@ -182,25 +182,42 @@ measured evidence above the 500-view sample floor, one lever at a time.
 Proof example: `tools/virality-analyzer/examples/before-after-youssef/`
 (BEFORE 64.1 advice -> AFTER 74.4 verdict on the published film).
 
-<!-- hook-taxonomy-mandatory:v1 -->
-## Hooks Mandatory (owner order 2026-12-20)
-Every video/output here MUST pass the hook gate
-(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
-anticipation, fake-out, danger, curiosity gap, incomplete list,
-process-first, before/after, impossible number, villain, confession,
-wrong-answer, countdown, comparison, shock, question, pattern
-interrupt, audio/text hooks, and more). No script/render without
-declared hook: types, source scene, Frame 0, 0-4 word text, first
-line, first sound, open question, stakes, partial/full payoff times.
-STORY LAW: open at the MOST EXCITING scene (cold open / in medias
-res), withhold its outcome, then rewind/continue and return to that
-scene for payoff; never setup/greeting/logo/title/definition first.
-Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
--> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
-callback. Adaptation here: most-exciting-scene cold open for stories; anticipation/fake-out/danger where they fit; wisdom/verdict as payoff. Truth/Arabic veto;
-measure VVSA/stayed + APV/completion, predicted vs realised logged.
-Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
-claim, lead-magnet engagement, not proof); no hook guarantees virality.
+<!-- sound-library-sfx:v1 -->
+## Sound Library SFX — مكتبة الأصوات (owner order 2026-12-19)
+Audio stage MUST load `skills/sound-library-sfx/SKILL.md`: any sound
+(خطوات footsteps, دقة ساعة clock tick, whoosh, paper/printer, conveyor,
+stamp, SMS, ambience, cartoon movement) resolved core-library (96 CC0) →
+synthesise → approved external (Kenney CC0 / Openverse cc0,by / Freesound
+CC0-BY / Pixabay manual / Sonniss local; BBC + CC BY-NC banned), mixed as
+separate layers beside narration (A voice / B element foley / C transition /
+D ambience / E music only when ordered), peak-aligned to event frames,
+ducked under voice, -14 LUFS / <=-1.5 dBTP measured, SFX ledger with
+deliberate-silence reasons. QC hard-fails missing ledger/licence rows.
+Central library: ~/workspace/custom-skills/sound-library-sfx/library/
+(regenerate: scripts/synth_library.py; search Arabic/English:
+scripts/search_sounds.py خطوات).
+
+## Scene / Background / Faces skills (2026-12-19)
+Mandatory at look+motion stages, copied from studio-stick-man-wow:
+`skills/scene-composition/` (three planes, silent-read gate),
+`skills/background-art/` (L0/L1 set, palette lock, Arabic signage in render
+layer), `skills/background-motion/` (ambient loops + subtlety budget + SFX
+hooks), `skills/faces-expressions/` (neck invariant, gaze-before-head,
+blink cadence, expression sheet). Proof frame must pass all four gates.
+
+<!-- montage-editing:v1 -->
+## Montage editing stage (mandatory)
+Edit/cut stage MUST load `skills/montage-editing/SKILL.md`: story-first
+EDL before timeline work, Murch Rule of Six, Eisenstein montage type
+declared per sequence, cut on action, J/L cuts, pacing curve per format,
+transitions with meaning + SFX sync, and ALL audio layers together —
+narration + element foley + transitions + ambience ducked under voice,
+never dropping one layer to save another (missing layer = named open
+item, not a finished edit). QC: audit_edit.py loudness/silence/black/
+freeze/scene report + frame strip + muted and eyes-closed passes.
+
+## Element distribution + friendly faces (2026-12-19)
+Mandatory: element-distribution layout sketch gate (real-place layout; exam/classroom = desk grid rows x columns + aisles, perspective scale, collision checks) before art; faces-expressions friendly-appeal rules (small mouths, NO teeth grids/scary grins unless villain declared, soft brows, gaze+blink).
 
 <!-- keyword-outlier-recommendations:v1 -->
 ## Keyword & Outlier Recommendations (owner order 2026-12-20, vidIQ-style)
@@ -216,3 +233,15 @@ Stage 3: title tournament with declared heuristic score + tags ranked by
 keyword score, zero duplication with thumbnail. Stage 10: predicted keyword/
 title score vs realised multiple; recalibrate weights only on >=10 videos.
 Scorer: `skills/keyword-outlier-recommendations/scripts/keyword_score.py`.
+
+<!-- pre-publish-checklist:v1 -->
+## Final stage — Pre-Publish Checklist (owner order 2026-12-20)
+Before ANY upload (manual or automatic), run `PRE_PUBLISH_CHECKLIST.md`
+in full: keyword/outlier, declared hook, trending thumbnail, trending
+caption writing + Arabic anti-tofu glyph gate
+(`skills/trending-caption-motion/`, mandatory at Stage 7/8 captions),
+title/description/tags, pinned comment, audio LUFS, virality AFTER
+score reported (report-only until calibration, owner decision
+2026-12-20; stop only garbled Arabic/tofu or real error), channel/
+duplicate/AI-disclosure integrity, and a publish report naming the
+skills used. Unchecked item = do not upload, report the blocker.
