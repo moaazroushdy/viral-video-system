@@ -262,3 +262,6 @@ QC: muted, 360p, grayscale, safe-zone overlay, word-sync spot-check.
 Renderer: `skills/trending-caption-motion/scripts/caption_motion_render.py`
 (accepts input path; re-runs unchanged on the AI-upscaled master).
 Vendor retention percentages are claims, never measured fact.
+
+## Gemini Hollywood Viral Instructions V3 (owner order 2026-12-20)
+Paste-once master instructions for Gemini/Gemini Flow: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` — viral first-5-seconds opening (hook tournament), Hollywood story structure, attention-renewal clock to the last moment, full camera/light/composition grammar, shot list before prompts, <=10s Flow clip contract with last-frame chaining, captions as edit layer, publish pack and self-QC >=75. Per-video input is the story card at the end of that file; trend claims require a supplied reference/keyword or are labelled hypothesis.
