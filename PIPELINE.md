@@ -30,9 +30,10 @@ Skills 071-090. Beauty gate, depth/parallax, color script, safe-zone typography,
 Skills 091-100 + pacing-remake exact tune on the final cut (Phase 4 gate in `skills/pacing-remake-reference-clone/SKILL.md`). Beat cuts, proof B-roll, pattern interrupts, muted watch, frame strip, mobile+desktop, measure_video (cuts/stills/CV/LUFS).
 
 ## Stage 9 — Score & Publish
-Skills 101-110. Viral probability score/100 + interval (cap 35%): ≥75 publish, 60-74 fix one variable, <60 reject. Slot, description SEO, pinned wisdom+question, cross-platform native packaging.
+Skills 101-110 + `skills/triple-post-trial-variant-test/SKILL.md` (when a film is chosen for variant testing: up to 3 declared one-variable variants, staggered, duplicate check + AI disclosure per variant). Viral probability score/100 + interval (cap 35%): ≥75 publish, 60-74 fix one variable, <60 reject. Slot, description SEO, pinned wisdom+question, cross-platform native packaging.
 
 ## Stage 10 — Measure & Iterate (24h / 7d / weekly)
+Variant tests (`skills/triple-post-trial-variant-test/SKILL.md`): 24h first read, 48h verdict age-matched (stayed/VVSA, APV/AVD, shares/saves/subs per 1k views), predeclared winner criteria, Keep/Kill/Retest; winner gets repackage/main slot/sequel, losers stay published.
 Funnel: Shown → VVSA → Engaged → APV/curve → Satisfaction → Shares/Saves. Symptom-cause-fix matrix. Decision: SEQUEL (one variable) / REWORK / KILL / INCONCLUSIVE-SAMPLE. Record prediction vs outcome; append lesson to skill.
 
 ## Pre-video checklist (copy per video)
@@ -305,3 +306,26 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+## Triple-Post Trial Variant Test (owner order 2026-12-21)
+Mandatory when a film is chosen for variant testing: load
+`skills/triple-post-trial-variant-test/SKILL.md` (اختبار النشر
+الثلاثي والنسخ; canonical mirror
+`~/workspace/custom-skills/triple-post-trial-variant-test/SKILL.md`).
+Instagram Trial Reels (non-followers only, hidden from
+followers/profile until shared; public + recommendation-eligible
++ >=200 followers professional / >=1,000 personal per Instagram
+Help Centre as read Dec 2026) do not exist on TikTok/YouTube —
+there the seed wave is built into the feed. Our adaptation:
+V1 original main publish; V2 one-variable variant (numbered/
+specific hook text OR thumbnail OR caption style OR music/SFX OR
+flip only with no burned text/labels); V3 second one-variable
+variant on another platform/time. One variable per variant,
+declared before publish (never 3 alterations at once). Stagger
+declared in hours, respect 3/day cadence, 24h read / 48h verdict
+age-matched, winner criteria predeclared (e.g. stayed +10pts or
+views 2x same age), Keep/Kill/Retest; winner repackage/main
+slot/sequel, losers stay (don't delete flops). Duplicate check +
+AI disclosure per variant; no identical re-upload spam. Creator
+3x claim is a hypothesis to test, never a promise (Lake variant
+lost at 24h: 1,072/39.7% vs 2,550/59.7%).

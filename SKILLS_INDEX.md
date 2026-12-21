@@ -234,3 +234,6 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+## Triple-Post Trial Variant Test (2026-12-21)
+- **[Triple-Post — اختبار النشر الثلاثي والنسخ](skills/triple-post-trial-variant-test/SKILL.md)** — IG Trial Reels explained (non-followers only) + adapted protocol for YouTube/TikTok: up to 3 declared one-variable variants, staggered, 24h read / 48h verdict, winner repackage/main slot, losers stay; Stage 9/10 + pre-publish checklist section.

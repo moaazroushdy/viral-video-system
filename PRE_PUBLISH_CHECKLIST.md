@@ -94,7 +94,18 @@ error (corrupt file, wrong channel, duplicate, unfixable package).
   publish report. Unchecked = do not upload.
   → `skills/pacing-remake-reference-clone/SKILL.md`
 
-## 11. Report — التقرير
+## 11. Triple-post variant test — اختبار النسخ الثلاثي
+- [ ] If this film is variant-tested: variants declared before
+  publish (V1 original / V2 one variable / V3 one variable other
+  platform-time), variable named exactly, everything else fixed;
+  flip veto if burned text/labels present.
+- [ ] Stagger hours declared, 3/day cadence respected, no same
+  slot/audience cannibalisation; duplicate check + AI disclosure
+  per variant; winner criteria predeclared (stayed/APV/shares
+  per 1k, 24h read / 48h verdict). Losers stay published.
+  -> `skills/triple-post-trial-variant-test/SKILL.md`
+
+## 12. Report — التقرير
 - [ ] Publish report names: link, channel, score, skills used by name,
   thumbnail/pin outcome, any blocker verbatim. No link = not published.
 
