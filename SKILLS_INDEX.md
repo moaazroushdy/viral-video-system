@@ -216,3 +216,6 @@ claim, lead-magnet engagement, not proof); no hook guarantees virality.
 
 ## Keyword & Outlier Recommendations (2026-12-20)
 - **[Keyword & Outlier Recommendations](skills/keyword-outlier-recommendations/SKILL.md)** — vidIQ-style keyword/outlier/title/tag recommendations with declared formulas and free sources; mandatory Stage 0/1/2/3 before script.
+
+## Pacing Remake Reference Clone (2026-12-21)
+- **[Pacing Remake — إعادة صنع الإيقاع من مرجع فايرل](skills/pacing-remake-reference-clone/SKILL.md)** — forensic pacing teardown + beat-by-beat pacing map + remake with our footage only + mandatory pre-publish exact-tune gate (Stage 5/8 + final checklist §10); don't delete flops, repackage one variable 24/48h.

@@ -18,7 +18,7 @@ Skills 021-030. Title (3 variants) + thumbnail/Frame0 (stamp/grayscale/168px) + 
 Skills 031-050. First 1.5s visual+verbal, open loop, But/Therefore beats, escalation ladder, emotion arc, earned twist, wisdom verdict, loop ending. Payoff map with timestamps.
 
 ## Stage 5 — Retention Engineering
-Skills 051-060. Visual reset ~2s, retention-by-action unfinished task, progress counter, information drip, rhythm CV, re-hook at 40-60%, dead-air removal.
+Skills 051-060 + `skills/pacing-remake-reference-clone/SKILL.md` (mandatory when a proven reference exists: forensic pacing teardown + pacing map before edit/render; declare none + golden pacing otherwise). Visual reset ~2s, retention-by-action unfinished task, progress counter, information drip, rhythm CV, re-hook at 40-60%, dead-air removal.
 
 ## Stage 6 — Psychology Triggers
 Skills 061-070. Named share, save utility, comment binary, identity signal, honest proof, peak-end. Declare share/save/comment triggers in brief — if none, redesign.
@@ -27,7 +27,7 @@ Skills 061-070. Named share, save utility, comment binary, identity signal, hone
 Skills 071-090. Beauty gate, depth/parallax, color script, safe-zone typography, voice emotion sheet, Arabic pronunciation transcribe-back, golden announcer, SFX ledger, mix loudness.
 
 ## Stage 8 — Edit & QC
-Skills 091-100. Beat cuts, proof B-roll, pattern interrupts, muted watch, frame strip, mobile+desktop, measure_video (cuts/stills/CV/LUFS).
+Skills 091-100 + pacing-remake exact tune on the final cut (Phase 4 gate in `skills/pacing-remake-reference-clone/SKILL.md`). Beat cuts, proof B-roll, pattern interrupts, muted watch, frame strip, mobile+desktop, measure_video (cuts/stills/CV/LUFS).
 
 ## Stage 9 — Score & Publish
 Skills 101-110. Viral probability score/100 + interval (cap 35%): ≥75 publish, 60-74 fix one variable, <60 reject. Slot, description SEO, pinned wisdom+question, cross-platform native packaging.
@@ -265,3 +265,28 @@ Vendor retention percentages are claims, never measured fact.
 
 ## Gemini Hollywood Viral Instructions V3 (owner order 2026-12-20)
 Paste-once master instructions for Gemini/Gemini Flow: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` — viral first-5-seconds opening (hook tournament), Hollywood story structure, attention-renewal clock to the last moment, full camera/light/composition grammar, shot list before prompts, <=10s Flow clip contract with last-frame chaining, captions as edit layer, publish pack and self-QC >=75. Per-video input is the story card at the end of that file; trend claims require a supplied reference/keyword or are labelled hypothesis.
+
+## Pacing Remake — Exact Tune Before Publish (owner order 2026-12-21)
+Mandatory: load `skills/pacing-remake-reference-clone/SKILL.md`
+(إعادة صنع الإيقاع من مرجع فايرل; canonical mirror
+`~/workspace/custom-skills/pacing-remake-reference-clone/SKILL.md`).
+Stage 5/8: forensic pacing teardown of the proven reference
+(shot in/out, median/P90/CV, stillness, text timing, transitions,
+hook 0-2s, rehooks, payoff %, loop) -> pacing map table
+(reference beat -> our beat -> delta s -> match/fix/declared
+deviation). Tolerances: hook proposition <=3s, first state change
+<=1s story, shot median within ±25% of reference or declared,
+no still >3s, payoff >=85% or declared loop, text/sound sync
+±80ms. Remake pacing/structure grammar with OUR footage/animation
+only — never frames/audio/music/characters/text verbatim;
+formulation difference declared. Final pre-publish exact-tune gate
+(Phase 4): map overlaid on final mp4, fix one lever at a time
+(bounded hill-climbing caps), re-measure, BEFORE/AFTER analyzer
+report-only, garbled Arabic + text error-zone hard vetoes,
+sign-off numbers in publish report. No reference = declare none +
+channel golden pacing (Lake 0:16). Don't delete flops: repackage/
+remake one variable, measure 24/48h Keep/Kill. Craze.ai Remake is
+an optional external test only (Free limited 720p, Pro $19/mo
+credits, no fixed price; signup/spend = owner decision); local
+method is default. Creator 150-vs-15M claim is not a promise;
+calibrated interval only.

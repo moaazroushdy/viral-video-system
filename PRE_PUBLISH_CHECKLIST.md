@@ -78,6 +78,22 @@ error (corrupt file, wrong channel, duplicate, unfixable package).
   → `~/workspace/custom-skills/social-publishing-channel-lock/SKILL.md`
   (or the channel-lock skill routed in AGENTS.md)
 
-## 10. Report — التقرير
+## 10. Pacing remake exact tune — تظبيط الإيقاع بالظبط
+- [ ] Proven reference declared (link + views/likes as seen + date +
+  coverage: full file/preview/metadata) or «لا مرجع» + golden pacing
+  (Lake 0:16) declared.
+- [ ] Pacing map in package: reference beat → our beat → Δs →
+  match/fix/declared deviation+reason; tolerances pass (hook ≤3s,
+  first state change ≤1s, shot median ±25% of reference or declared,
+  no still >3s, payoff ≥85% or declared loop, sync ±80ms).
+- [ ] Final mp4 measured against the map (not intention); every
+  «fix» row fixed one lever at a time and re-measured; BEFORE/AFTER
+  analyzer scores on record (report-only until calibration).
+- [ ] Own footage/animation only, formulation difference declared,
+  no copied frames/audio/music/text; sign-off numbers ready for
+  publish report. Unchecked = do not upload.
+  → `skills/pacing-remake-reference-clone/SKILL.md`
+
+## 11. Report — التقرير
 - [ ] Publish report names: link, channel, score, skills used by name,
   thumbnail/pin outcome, any blocker verbatim. No link = not published.
