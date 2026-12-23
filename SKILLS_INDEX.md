@@ -244,3 +244,5 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 - **[Mounayri Content Engine](skills/mounayri-content-engine/SKILL.md)** — Omar El Mounayri system: hypothesis/test/retention-curve loop, build from second one, repeatable formats, 11–17s one-liner winner vs 55–90s selling loser (measured), brand-inside-story, agency 14-day report, 3-layer funnel attention→brands→academy; claims labelled, median not best video.
 
 - **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
+
+- **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
