@@ -240,3 +240,5 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 
 ## Scoreboard Escalation (2026-12-23)
 - **[Scoreboard Escalation — تصعيد لوحة النتيجة](skills/scoreboard-escalation/SKILL.md)** — abstract forces as named characters on two tug-of-war teams (X vs Y) under a visible scoreboard; entrants one by one ~every 2s, every entry changes score + rope, exact tie at peak, giant boss flips against hero, one keystone trait planted in Frame 0 enters last: hero ∞ / opponents 0, summit + quotable verdict; Stage 1/3/4/5 declared format + pre-publish checklist §12; reference likes are observation, formula measured 24/48h, never a promise.
+
+- **[Mounayri Content Engine](skills/mounayri-content-engine/SKILL.md)** — Omar El Mounayri system: hypothesis/test/retention-curve loop, build from second one, repeatable formats, 11–17s one-liner winner vs 55–90s selling loser (measured), brand-inside-story, agency 14-day report, 3-layer funnel attention→brands→academy; claims labelled, median not best video.
