@@ -105,7 +105,25 @@ error (corrupt file, wrong channel, duplicate, unfixable package).
   per 1k, 24h read / 48h verdict). Losers stay published.
   -> `skills/triple-post-trial-variant-test/SKILL.md`
 
-## 12. Report — التقرير
+## 12. Scoreboard escalation — تصعيد لوحة النتيجة (if declared format)
+- [ ] Score sheet in package and obeyed exactly: every entrant
+  changes the score (no Δ=0 entries), running arithmetic exact,
+  lead changes ≥2, exact tie at ~55–65%, boss delta the biggest
+  pre-keystone flip against the hero, ∞/0 arrive together once.
+- [ ] Keystone planted in Frame 0 (empty slot/silhouette), withheld
+  until last entry, multiplier shown on teammates, verdict line
+  states the mechanism and is held ≥1.2s; summit payoff visible.
+- [ ] Board visible Frame 0 → verdict in top banner x140–760
+  y300–420, numbers pass 168px/120px/grayscale, entrant labels in
+  green zone, captions clear of board/rope; entry cadence ~2s,
+  no still >3s, payoff ≥85%.
+- [ ] Original characters/names/art/text/music only (grammar
+  cloned from reference, never its expression); Arabic anti-tofu
+  PASS on every name + ∞ glyph; 24/48h measurement plan declared
+  (baseline + winner criteria + one variable).
+  -> `skills/scoreboard-escalation/SKILL.md`
+
+## 13. Report — التقرير
 - [ ] Publish report names: link, channel, score, skills used by name,
   thumbnail/pin outcome, any blocker verbatim. No link = not published.
 

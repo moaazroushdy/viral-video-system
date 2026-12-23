@@ -237,3 +237,6 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 
 ## Triple-Post Trial Variant Test (2026-12-21)
 - **[Triple-Post — اختبار النشر الثلاثي والنسخ](skills/triple-post-trial-variant-test/SKILL.md)** — IG Trial Reels explained (non-followers only) + adapted protocol for YouTube/TikTok: up to 3 declared one-variable variants, staggered, 24h read / 48h verdict, winner repackage/main slot, losers stay; Stage 9/10 + pre-publish checklist section.
+
+## Scoreboard Escalation (2026-12-23)
+- **[Scoreboard Escalation — تصعيد لوحة النتيجة](skills/scoreboard-escalation/SKILL.md)** — abstract forces as named characters on two tug-of-war teams (X vs Y) under a visible scoreboard; entrants one by one ~every 2s, every entry changes score + rope, exact tie at peak, giant boss flips against hero, one keystone trait planted in Frame 0 enters last: hero ∞ / opponents 0, summit + quotable verdict; Stage 1/3/4/5 declared format + pre-publish checklist §12; reference likes are observation, formula measured 24/48h, never a promise.

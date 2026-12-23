@@ -15,10 +15,10 @@ Skills 001,005,007,102. Persona sheet: exact person, pain words, objections, nam
 Skills 021-030. Title (3 variants) + thumbnail/Frame0 (stamp/grayscale/168px) + hook line = one promise, zero duplication. Stranger silent test <1s.
 
 ## Stage 4 — Hook & Story
-Skills 031-050. First 1.5s visual+verbal, open loop, But/Therefore beats, escalation ladder, emotion arc, earned twist, wisdom verdict, loop ending. Payoff map with timestamps.
+Skills 031-050 + `skills/scoreboard-escalation/SKILL.md` (when the declared format is a scoreboard match: abstract forces as named tug-of-war teams, score sheet locked before script, tie at peak, boss flip, keystone ∞/0, summit + verdict). First 1.5s visual+verbal, open loop, But/Therefore beats, escalation ladder, emotion arc, earned twist, wisdom verdict, loop ending. Payoff map with timestamps.
 
 ## Stage 5 — Retention Engineering
-Skills 051-060 + `skills/pacing-remake-reference-clone/SKILL.md` (mandatory when a proven reference exists: forensic pacing teardown + pacing map before edit/render; declare none + golden pacing otherwise). Visual reset ~2s, retention-by-action unfinished task, progress counter, information drip, rhythm CV, re-hook at 40-60%, dead-air removal.
+Skills 051-060 + `skills/pacing-remake-reference-clone/SKILL.md` (mandatory when a proven reference exists: forensic pacing teardown + pacing map before edit/render; declare none + golden pacing otherwise) + scoreboard-escalation entry cadence when declared (one entrant ~every 2s, every entry changes score + rope). Visual reset ~2s, retention-by-action unfinished task, progress counter, information drip, rhythm CV, re-hook at 40-60%, dead-air removal.
 
 ## Stage 6 — Psychology Triggers
 Skills 061-070. Named share, save utility, comment binary, identity signal, honest proof, peak-end. Declare share/save/comment triggers in brief — if none, redesign.
@@ -329,3 +329,30 @@ slot/sequel, losers stay (don't delete flops). Duplicate check +
 AI disclosure per variant; no identical re-upload spam. Creator
 3x claim is a hypothesis to test, never a promise (Lake variant
 lost at 24h: 1,072/39.7% vs 2,550/59.7%).
+
+## Scoreboard Escalation — تصعيد لوحة النتيجة (owner-supplied reference 2026-12-23)
+Declared-format skill: load `skills/scoreboard-escalation/SKILL.md`
+(canonical mirror `~/workspace/custom-skills/scoreboard-escalation/SKILL.md`)
+at Stage 1/3/4/5 when the film is a scoreboard match (The Stickler
+reel https://www.facebook.com/reel/1032125329354189/, 44,927 likes
+as supplied/seen — observation, not proof or promise). Abstract
+forces become named characters on two tug-of-war teams (X vs Y)
+under a scoreboard visible Frame 0 to verdict; entrants arrive one
+by one ~every 2s and every entry changes the score and the rope
+(rehook); lead changes >=2, exact tie at the peak (~55-65%), giant
+boss (>=1.8x) flips the match against the hero, one keystone trait
+planted in Frame 0 and withheld enters last and multiplies the
+whole team: hero infinity, opponents 0, summit payoff, one quotable
+verdict line stating the mechanism. Score sheet (entry, delta,
+running score, time) locked before script/render; arithmetic exact,
+deltas legible (small 1-2, strong 3-4, boss 5-8), cast 7-11
+(35-45s) or 5-7 (16-25s). Hook declared per
+hook-taxonomy-mandatory (contest + number + incomplete-list +
+antagonist; keystone teased, name withheld unless title promises
+it). Board = top banner x140-760 y300-420, teams/rope in green zone,
+captions clear of board/rope, Arabic anti-tofu incl. infinity glyph.
+Bounded hill-climbing variants (keystone / boss delta / entry order
+/ hook / verdict, one lever each); measure 24h read / 48h verdict
+age-matched vs declared baseline, <500 views = no conclusion.
+Original characters/art/text/music only — grammar cloned, never the
+reference's expression. Pre-publish: PRE_PUBLISH_CHECKLIST.md §12.
