@@ -271,3 +271,11 @@ retention data claimed. Mechanism is compatible with our measured
 signals (contest/task/board films strongest; Frame-0 swipe-stop is
 the bottleneck; length drags) but unproven on our channels until
 24/48h measurement above the 500-view floor. No view/like promise.
+
+## Lesson 2026-12-23 — V1 rejected, summary-only build banned
+Owner rejected V1 («وحش جدا ومش زي الحقيقة خالص»), deleted it.
+Cause: built from metadata+summary, no frame study; crowded tiny
+figures, roster panels, dead bottom half. Law: reference remake =
+frame-by-frame study + reference-vs-proof comparison sheet +
+spacious staging (studio-stick-man-wow `reference-match-quality-gate`)
+before render; owner sees remake before publish after a rejection.
