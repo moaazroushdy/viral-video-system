@@ -358,3 +358,5 @@ Original characters/art/text/music only — grammar cloned, never the
 reference's expression. Pre-publish: PRE_PUBLISH_CHECKLIST.md §12.
 
 Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — written hypothesis before publish, retention-curve drop = named defect, one-variable fix, repeat winning format, never sell inside entertainment video, monthly median-decay check.
+
+- **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
