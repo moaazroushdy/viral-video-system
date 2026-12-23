@@ -356,3 +356,5 @@ Bounded hill-climbing variants (keystone / boss delta / entry order
 age-matched vs declared baseline, <500 views = no conclusion.
 Original characters/art/text/music only — grammar cloned, never the
 reference's expression. Pre-publish: PRE_PUBLISH_CHECKLIST.md §12.
+
+Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` — written hypothesis before publish, retention-curve drop = named defect, one-variable fix, repeat winning format, never sell inside entertainment video, monthly median-decay check.
