@@ -150,3 +150,9 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+<!-- visual-opening-moves:check -->
+- [ ] Opening move declared + proof strip Frame 0/0.5s/1s/2s: motion
+  starts Frame 0, resolves ≤1.2s, muted topic+stake+question readable,
+  eyes y≈640±20, hook pill uncovered, no red-zone content.
+  -> `skills/visual-opening-moves/SKILL.md`
