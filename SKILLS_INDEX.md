@@ -249,3 +249,8 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 
 <!-- kienobi-content-system:v1 -->
 - **kienobi-content-system** — umbrella: outlier research (5x/small creators), 3E mix, hook stacking, storytelling six, B-roll banking + 3-shot coverage, batch, double-down/trial, still-image/carousel execution, editing-robot pipeline. `skills/kienobi-content-system/SKILL.md` (owner 2026-12-26; cross-links raw-to-edited-layers + visual-opening-moves).
+
+
+<!-- abdulrhman-cinematic-system -->
+## AbdUlrh Man Cinematic System (2026-12-26)
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Hook/packaging §6 Stage0. Owner laws win; measure 24/48h.
