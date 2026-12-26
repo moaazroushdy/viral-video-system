@@ -123,6 +123,15 @@ error (corrupt file, wrong channel, duplicate, unfixable package).
   (baseline + winner criteria + one variable).
   -> `skills/scoreboard-escalation/SKILL.md`
 
+## 14. Raw-to-edited layers — طبقات من الخام للممنتج
+- [ ] 5-layer gate PASS or declared N/A+reason: Raw story mute-clear,
+  Captions sync/safe-zone/anti-tofu, Zoom/interrupts (change ≤2-3s,
+  no still >3s), Graphics purpose test (≤3, legible 168px),
+  BGM&SFX (music only if ordered, ledger, -14 LUFS).
+- [ ] Raw-vs-edited proof strip (same 3-5 timestamps + Frame 0) in
+  package; Edited visibly beats Raw muted at 360p or one-lever fix done.
+  -> `skills/raw-to-edited-layers/SKILL.md`
+
 ## 13. Report — التقرير
 - [ ] Publish report names: link, channel, score, skills used by name,
   thumbnail/pin outcome, any blocker verbatim. No link = not published.
